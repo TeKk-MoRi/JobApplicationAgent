@@ -1,0 +1,580 @@
+{
+  "name": "Morteza Nejat Savoji",
+  "professionalTitle": "Senior .NET Developer",
+  "currentCountry": "Iran",
+  "yearsOfExperience": 9,
+  "targetTitles": [
+    "Senior .NET Developer",
+    "Senior Backend Developer",
+    "Lead .NET Developer",
+    "Technical Lead",
+    "Backend Software Engineer"
+  ],
+  "targetCountries": [
+    "Netherlands",
+    "Norway",
+    "Finland",
+    "Germany",
+    "Canada",
+    "United Kingdom"
+  ],
+  "domains": [
+    "logistics",
+    "CRM",
+    "financial",
+    "accounting",
+    "e-commerce",
+    "SaaS"
+  ],
+  "skills": [
+    {
+      "name": "C#",
+      "category": "Professional",
+      "aliases": [
+        "csharp"
+      ],
+      "evidence": "Used throughout professional backend, desktop, web, and mobile work.",
+      "canAppearInProfessionalSummary": true
+    },
+    {
+      "name": ".NET",
+      "category": "Professional",
+      "aliases": [
+        "dotnet",
+        ".NET Core"
+      ],
+      "evidence": "Primary professional platform across approximately nine years.",
+      "canAppearInProfessionalSummary": true
+    },
+    {
+      "name": "ASP.NET Core Web API",
+      "category": "Professional",
+      "aliases": [
+        "ASP.NET Core",
+        "Web API",
+        "REST API",
+        "RESTful APIs"
+      ],
+      "evidence": "Delivered production APIs and backend services.",
+      "canAppearInProfessionalSummary": true
+    },
+    {
+      "name": "MediatR",
+      "category": "Professional",
+      "aliases": [
+        "mediator pattern"
+      ],
+      "evidence": "Listed in resume skills and used in the e-commerce project.",
+      "canAppearInProfessionalSummary": false
+    },
+    {
+      "name": "Keycloak",
+      "category": "Professional",
+      "aliases": [
+        "identity provider",
+        "OIDC"
+      ],
+      "evidence": "Listed in resume skills; implemented authentication and permission integration in the e-commerce project.",
+      "canAppearInProfessionalSummary": false
+    },
+    {
+      "name": "CQRS",
+      "category": "Professional",
+      "aliases": [
+        "command query responsibility segregation"
+      ],
+      "evidence": "Used in production backend services according to the resume.",
+      "canAppearInProfessionalSummary": true
+    },
+    {
+      "name": "DDD",
+      "category": "Professional",
+      "aliases": [
+        "domain-driven design",
+        "domain driven design"
+      ],
+      "evidence": "Listed in resume architecture skills and used in the e-commerce project.",
+      "canAppearInProfessionalSummary": true
+    },
+    {
+      "name": "Microservices",
+      "category": "Professional",
+      "aliases": [
+        "microservice architecture"
+      ],
+      "evidence": "Worked with microservices in production logistics systems.",
+      "canAppearInProfessionalSummary": true
+    },
+    {
+      "name": "Event-Driven Architecture",
+      "category": "Professional",
+      "aliases": [
+        "event driven",
+        "asynchronous messaging"
+      ],
+      "evidence": "Used for high-throughput production backend services.",
+      "canAppearInProfessionalSummary": true
+    },
+    {
+      "name": "Software Architecture",
+      "category": "Professional",
+      "aliases": [
+        "system design",
+        "architecture"
+      ],
+      "evidence": "Led architectural decisions and technical direction as Technical Team Lead.",
+      "canAppearInProfessionalSummary": true
+    },
+    {
+      "name": "PostgreSQL",
+      "category": "Professional",
+      "aliases": [
+        "postgres",
+        "postgresql"
+      ],
+      "evidence": "Listed in resume data skills and used in the independent e-commerce project.",
+      "canAppearInProfessionalSummary": false
+    },
+    {
+      "name": "Oracle",
+      "category": "Professional",
+      "aliases": [
+        "oracle database"
+      ],
+      "evidence": "Used extensively in Tipax production systems.",
+      "canAppearInProfessionalSummary": false
+    },
+    {
+      "name": "SQL Server",
+      "category": "Professional",
+      "aliases": [
+        "mssql",
+        "Microsoft SQL Server"
+      ],
+      "evidence": "Listed in resume data skills and used across projects.",
+      "canAppearInProfessionalSummary": false
+    },
+    {
+      "name": "MongoDB",
+      "category": "Professional",
+      "aliases": [
+        "mongo"
+      ],
+      "evidence": "Used professionally at My Monshi.",
+      "canAppearInProfessionalSummary": false
+    },
+    {
+      "name": "Entity Framework Core",
+      "category": "Professional",
+      "aliases": [
+        "EF Core",
+        "Entity Framework"
+      ],
+      "evidence": "Used professionally and in independent projects.",
+      "canAppearInProfessionalSummary": false
+    },
+    {
+      "name": "Dapper",
+      "category": "Professional",
+      "aliases": [],
+      "evidence": "Used professionally for optimized data access.",
+      "canAppearInProfessionalSummary": false
+    },
+    {
+      "name": "Redis",
+      "category": "Professional",
+      "aliases": [
+        "distributed cache",
+        "caching"
+      ],
+      "evidence": "Implemented caching and achieved a reported 10x search improvement.",
+      "canAppearInProfessionalSummary": false
+    },
+    {
+      "name": "RabbitMQ",
+      "category": "Professional",
+      "aliases": [
+        "message broker",
+        "messaging"
+      ],
+      "evidence": "Used in the production microservices architecture described in the resume.",
+      "canAppearInProfessionalSummary": false
+    },
+    {
+      "name": "Ocelot",
+      "category": "Professional",
+      "aliases": [
+        "API Gateway"
+      ],
+      "evidence": "Used for centralized routing in a production microservices architecture.",
+      "canAppearInProfessionalSummary": false
+    },
+    {
+      "name": "Unit Testing",
+      "category": "Professional",
+      "aliases": [
+        "unit tests",
+        "automated testing"
+      ],
+      "evidence": "Listed in resume testing skills.",
+      "canAppearInProfessionalSummary": false
+    },
+    {
+      "name": "xUnit",
+      "category": "Professional",
+      "aliases": [
+        "xunit"
+      ],
+      "evidence": "Used for automated tests.",
+      "canAppearInProfessionalSummary": false
+    },
+    {
+      "name": "FluentAssertions",
+      "category": "Professional",
+      "aliases": [
+        "Fluent Assertions"
+      ],
+      "evidence": "Used for automated tests.",
+      "canAppearInProfessionalSummary": false
+    },
+    {
+      "name": "CI/CD",
+      "category": "Professional",
+      "aliases": [
+        "continuous integration",
+        "continuous delivery"
+      ],
+      "evidence": "Listed in resume delivery skills.",
+      "canAppearInProfessionalSummary": false
+    },
+    {
+      "name": "Docker",
+      "category": "IndependentProject",
+      "aliases": [
+        "containers",
+        "containerization"
+      ],
+      "evidence": "Used for local infrastructure and learning projects.",
+      "canAppearInProfessionalSummary": false
+    },
+    {
+      "name": "YARP",
+      "category": "IndependentProject",
+      "aliases": [
+        "YARP Reverse Proxy"
+      ],
+      "evidence": "Implemented as the gateway in the e-commerce project.",
+      "canAppearInProfessionalSummary": false
+    },
+    {
+      "name": "Azure Service Bus",
+      "category": "IndependentProject",
+      "aliases": [
+        "Service Bus"
+      ],
+      "evidence": "Built a passwordless Orders API to queue to Payments Worker learning project.",
+      "canAppearInProfessionalSummary": false
+    },
+    {
+      "name": "Azure Identity",
+      "category": "IndependentProject",
+      "aliases": [
+        "Azure RBAC",
+        "Managed Identity",
+        "DefaultAzureCredential"
+      ],
+      "evidence": "Completed local passwordless Service Bus authentication using Azure Identity and RBAC.",
+      "canAppearInProfessionalSummary": false
+    },
+    {
+      "name": "Azure SQL",
+      "category": "IndependentProject",
+      "aliases": [],
+      "evidence": "Used in the Azure order processing learning project.",
+      "canAppearInProfessionalSummary": false
+    },
+    {
+      "name": "Azure Key Vault",
+      "category": "IndependentProject",
+      "aliases": [
+        "Key Vault"
+      ],
+      "evidence": "Configured in the Azure learning project.",
+      "canAppearInProfessionalSummary": false
+    },
+    {
+      "name": "Application Insights",
+      "category": "Learning",
+      "aliases": [
+        "Azure Application Insights"
+      ],
+      "evidence": "Planned and partially configured in the Azure learning project.",
+      "canAppearInProfessionalSummary": false
+    },
+    {
+      "name": "Terraform",
+      "category": "Learning",
+      "aliases": [
+        "IaC",
+        "infrastructure as code"
+      ],
+      "evidence": "Created and managed an Azure resource group in a Terraform learning module.",
+      "canAppearInProfessionalSummary": false
+    },
+    {
+      "name": "Angular",
+      "category": "Learning",
+      "aliases": [
+        "Angular framework"
+      ],
+      "evidence": "Planned learning target and frontend for this product.",
+      "canAppearInProfessionalSummary": false
+    },
+    {
+      "name": "Blazor",
+      "category": "Professional",
+      "aliases": [],
+      "evidence": "Listed in resume frontend skills.",
+      "canAppearInProfessionalSummary": false
+    },
+    {
+      "name": "JavaScript",
+      "category": "Professional",
+      "aliases": [
+        "JS"
+      ],
+      "evidence": "Used in freelance web applications.",
+      "canAppearInProfessionalSummary": false
+    },
+    {
+      "name": "HTML",
+      "category": "Professional",
+      "aliases": [
+        "HTML5"
+      ],
+      "evidence": "Used in freelance web applications.",
+      "canAppearInProfessionalSummary": false
+    },
+    {
+      "name": "CSS",
+      "category": "Professional",
+      "aliases": [
+        "CSS3"
+      ],
+      "evidence": "Used in freelance web applications.",
+      "canAppearInProfessionalSummary": false
+    }
+  ],
+  "immutableResumeSections": [
+    "Name",
+    "Professional Title",
+    "Contact Information",
+    "Professional Summary",
+    "Skills",
+    "Professional Experience",
+    "Projects",
+    "Education"
+  ],
+  "resumeGuardrails": [
+    "Do not change employer names, job titles, dates, education, or verified metrics.",
+    "Do not invent experience or tools to match a job description.",
+    "Keep contact information on one continuous line.",
+    "Keep Skills before Professional Experience.",
+    "Use real Word bullet paragraphs for experience and project bullets.",
+    "Do not use text boxes, floating shapes, or layout tables.",
+    "Treat Azure and Terraform as project or learning experience.",
+    "Treat Angular as learning experience.",
+    "Keep visual order identical to extracted reading order."
+  ],
+  "masterSummary": "Senior .NET Developer with 9+ years of experience delivering scalable backend systems for logistics, CRM, financial, and e-commerce platforms. Strong background in production API development, distributed systems, performance optimization, and ownership of business-critical services. Experienced in translating complex business requirements into reliable technical solutions, mentoring engineers, and improving system reliability and delivery quality.",
+  "contact": {
+    "email": "morteza.nejat966@gmail.com",
+    "linkedIn": "linkedin.com/in/morteza-nejat",
+    "gitHub": "github.com/tekk-mori",
+    "location": "Iran",
+    "relocationStatement": "Open to relocation"
+  },
+  "resumeSkillGroups": [
+    {
+      "name": "Backend & API",
+      "skills": [
+        "C#",
+        ".NET",
+        "ASP.NET Core Web API",
+        "RESTful APIs",
+        "MediatR",
+        "Keycloak",
+        "API Integration"
+      ]
+    },
+    {
+      "name": "Architecture",
+      "skills": [
+        "CQRS",
+        "DDD",
+        "Microservices",
+        "Event-Driven Architecture",
+        "Software Architecture"
+      ]
+    },
+    {
+      "name": "Data & Messaging",
+      "skills": [
+        "PostgreSQL",
+        "Oracle",
+        "SQL Server",
+        "MongoDB",
+        "Entity Framework Core",
+        "Dapper",
+        "Redis",
+        "RabbitMQ",
+        "Ocelot"
+      ]
+    },
+    {
+      "name": "Testing & Delivery",
+      "skills": [
+        "Unit Testing",
+        "xUnit",
+        "FluentAssertions",
+        "CI/CD",
+        "Docker"
+      ]
+    },
+    {
+      "name": "Frontend & Desktop",
+      "skills": [
+        "Razor Pages",
+        "Blazor",
+        "HTML",
+        "CSS",
+        "Bootstrap",
+        "JavaScript",
+        "Xamarin",
+        "WinForms",
+        "WPF"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "title": "Technical Team Lead",
+      "company": "Dana Solution",
+      "country": "Iran",
+      "startDate": "Mar 2025",
+      "endDate": "Mar 2026",
+      "companyDescription": "A software solutions provider delivering platforms for logistics, transportation, and intelligent enterprise systems, focused on process optimization and operational efficiency.",
+      "bullets": [
+        "Led backend delivery from requirement clarification through production release for 4-6 backend services, owning task planning, technical direction, code quality, and production readiness.",
+        "Shaped architectural decisions, reviewed technical approaches, and established engineering standards that balanced fast delivery with long-term system health.",
+        "Partnered with product owners and domain experts to understand business requirements in depth and translate them into clear, practical technical solutions aligned with business priorities.",
+        "Delivered high-throughput backend services using CQRS and event-driven architecture, supporting 200K+ daily orders, improving response times by 40%, and maintaining 99.9%+ uptime in production systems."
+      ]
+    },
+    {
+      "title": ".NET Developer",
+      "company": "Tipax",
+      "country": "Iran",
+      "startDate": "Aug 2022",
+      "endDate": "Mar 2025",
+      "companyDescription": "Tipax operates nationwide logistics and e-commerce platforms handling large volumes of operational and financial data.",
+      "bullets": [
+        "Engineered backend services for order management, logistics, and financial workflows using .NET and CQRS, with a strong focus on reliability under real production load.",
+        "Contributed to a microservices architecture based on asynchronous messaging with RabbitMQ and centralized routing through Ocelot, helping the platform scale and isolate failures more effectively.",
+        "Used Oracle, Entity Framework Core, and API integrations extensively to ensure data consistency, efficient data access, and predictable behavior in production environments."
+      ]
+    },
+    {
+      "title": ".NET Developer",
+      "company": "My Monshi",
+      "country": "Iran",
+      "startDate": "Sep 2020",
+      "endDate": "Aug 2022",
+      "companyDescription": "A B2B CRM platform focused on managing contacts and communication through audio/video calls, chats, and secure custom cloud storage.",
+      "bullets": [
+        "Collaborated with backend team members to shape RESTful APIs and clear integration flows across CRM modules, contributing to more consistent, maintainable, and reliable backend services.",
+        "Improved search performance by 10x by implementing Redis caching and optimizing data access using Dapper and MongoDB.",
+        "Researched complex technology to fulfill company needs and helped establish VoIP service capabilities, adding communication functionality and business value to the platform."
+      ]
+    },
+    {
+      "title": "Full Stack Developer",
+      "company": "Freelance",
+      "country": "Iran",
+      "startDate": "Nov 2017",
+      "endDate": "Sep 2020",
+      "companyDescription": "Delivered 20+ web, desktop, and mobile software solutions for multiple clients, from initial requirements to final delivery.",
+      "bullets": [
+        "Created web applications using ASP.NET MVC, HTML, CSS, Bootstrap, and JavaScript, focusing on reliability, responsiveness, and maintainable structure.",
+        "Built and maintained desktop applications using WinForms and WPF, addressing client-specific business needs and performance requirements.",
+        "Produced Android and iOS applications from the ground up using Xamarin, sharing business logic with backend services and ensuring consistent functionality across platforms."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "E-Commerce Backend Platform",
+      "type": "Independent Project",
+      "startDate": "Mar 2026",
+      "endDate": "Present",
+      "url": "github.com/TeKk-MoRi/E-Commerce",
+      "description": "A modular e-commerce backend covering catalog, order management, cart, identity, authentication, and production-ready API practices.",
+      "skills": [
+        ".NET",
+        "Entity Framework Core",
+        "PostgreSQL",
+        "MediatR",
+        "CQRS",
+        "DDD",
+        "Keycloak",
+        "xUnit",
+        "FluentAssertions",
+        "YARP",
+        "Docker"
+      ],
+      "bullets": [
+        "Engineering a modular e-commerce platform with .NET 10, Entity Framework Core, PostgreSQL, MediatR, CQRS, DDD, and Keycloak, focused on scalable catalog, order, cart, and identity workflows.",
+        "Implementing RESTful APIs, persistence, and business flows for product management, order management, authentication, cart, and customer-related scenarios with PostgreSQL-backed storage.",
+        "Applying TDD using xUnit and FluentAssertions to validate domain invariants and application command handlers while expanding the platform toward complete e-commerce workflows."
+      ]
+    },
+    {
+      "name": "Azure Order Processing",
+      "type": "Learning Project",
+      "startDate": "2026",
+      "endDate": "Present",
+      "url": "github.com/TeKk-MoRi/azure-order-processing",
+      "description": "A .NET learning project for passwordless Azure messaging, data storage, observability, and infrastructure as code.",
+      "skills": [
+        ".NET",
+        "Azure Service Bus",
+        "Azure Identity",
+        "Azure SQL",
+        "Azure Key Vault",
+        "Application Insights",
+        "Terraform",
+        "Docker"
+      ],
+      "bullets": [
+        "Built a .NET Orders API and Payments Worker connected through Azure Service Bus, with Azure SQL used for order persistence.",
+        "Implemented passwordless local authentication with Azure Identity and role-based access for Service Bus sender and receiver permissions.",
+        "Used Terraform to provision and manage learning infrastructure while continuing toward managed identity and Azure deployment."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Sc. Software Engineering",
+      "institution": "Tehran Azad University",
+      "location": "Tehran, Iran",
+      "graduation": "Graduated 2018"
+    }
+  ],
+  "applicationDefaults": {
+    "visaSponsorshipAnswer": "Yes. I currently reside in Iran and require employer-sponsored work authorization for this role.",
+    "workAuthorizationAnswer": "I do not currently hold work authorization in the destination country and would require visa or work-permit sponsorship.",
+    "relocationAnswer": "Yes. I am actively seeking relocation and am prepared to move for the right position.",
+    "noticePeriodAnswer": "I am available to start as soon as the visa and relocation process allows.",
+    "salaryExpectationAnswer": "I am open to a market-aligned offer based on the role, location, total compensation, and relocation support."
+  }
+}

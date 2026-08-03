@@ -1,0 +1,113 @@
+[
+  {
+    "externalId": "sample-nl-001",
+    "source": "International company careers",
+    "title": "Senior .NET Developer",
+    "company": "Northwind Mobility",
+    "country": "Netherlands",
+    "location": "Amsterdam",
+    "description": "Build high-volume logistics and financial services using C#, .NET, ASP.NET Core, PostgreSQL, RabbitMQ, Redis, and microservices. The team works in English and supports international relocation.",
+    "applyUrl": "https://example.com/jobs/sample-nl-001",
+    "publishedHoursAgo": 4,
+    "workplaceType": "Hybrid",
+    "sponsorshipStatus": "Confirmed",
+    "sponsorshipEvidence": "The posting explicitly offers visa sponsorship and relocation assistance.",
+    "languageRequirement": "EnglishOnly",
+    "salaryText": "\u20ac75,000\u2013\u20ac90,000 gross annually",
+    "requiredSkills": [
+      "C#",
+      ".NET",
+      "ASP.NET Core",
+      "PostgreSQL",
+      "Microservices"
+    ],
+    "preferredSkills": [
+      "RabbitMQ",
+      "Redis",
+      "Azure"
+    ],
+    "domainTags": [
+      "logistics",
+      "financial",
+      "SaaS"
+    ]
+  },
+  {
+    "externalId": "sample-de-remote",
+    "source": "International company careers",
+    "title": "Senior Backend Developer",
+    "company": "Remote Example GmbH",
+    "country": "Germany",
+    "location": "Remote in EU",
+    "description": "Remote backend role using .NET and SQL Server.",
+    "applyUrl": "https://example.com/jobs/sample-de-remote",
+    "publishedHoursAgo": 2,
+    "workplaceType": "Remote",
+    "sponsorshipStatus": "Confirmed",
+    "sponsorshipEvidence": "Visa sponsorship is available, but the role is remote-only.",
+    "languageRequirement": "EnglishOnly",
+    "salaryText": null,
+    "requiredSkills": [
+      ".NET",
+      "SQL Server"
+    ],
+    "preferredSkills": [],
+    "domainTags": [
+      "SaaS"
+    ]
+  },
+  {
+    "externalId": "sample-ca-unknown-visa",
+    "source": "International company careers",
+    "title": "Backend Software Engineer",
+    "company": "Maple Systems",
+    "country": "Canada",
+    "location": "Toronto",
+    "description": "Hybrid backend role using C#, .NET and Azure. The engineering team works in English.",
+    "applyUrl": "https://example.com/jobs/sample-ca-unknown-visa",
+    "publishedHoursAgo": 10,
+    "workplaceType": "Hybrid",
+    "sponsorshipStatus": "Unknown",
+    "sponsorshipEvidence": "The posting does not mention sponsorship or work-permit support.",
+    "languageRequirement": "EnglishOnly",
+    "salaryText": "CAD 120,000\u2013145,000",
+    "requiredSkills": [
+      "C#",
+      ".NET",
+      "Azure"
+    ],
+    "preferredSkills": [
+      "Terraform"
+    ],
+    "domainTags": [
+      "financial"
+    ]
+  },
+  {
+    "externalId": "sample-uk-old",
+    "source": "International company careers",
+    "title": "Lead .NET Developer",
+    "company": "Old Posting Ltd",
+    "country": "United Kingdom",
+    "location": "London",
+    "description": "Lead a .NET engineering team. Skilled Worker sponsorship is offered.",
+    "applyUrl": "https://example.com/jobs/sample-uk-old",
+    "publishedHoursAgo": 240,
+    "workplaceType": "OnSite",
+    "sponsorshipStatus": "Confirmed",
+    "sponsorshipEvidence": "Skilled Worker visa sponsorship is offered.",
+    "languageRequirement": "EnglishOnly",
+    "salaryText": "\u00a385,000",
+    "requiredSkills": [
+      "C#",
+      ".NET",
+      "Software Architecture"
+    ],
+    "preferredSkills": [
+      "Azure"
+    ],
+    "domainTags": [
+      "e-commerce"
+    ]
+  }
+]

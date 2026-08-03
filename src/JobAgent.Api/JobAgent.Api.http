@@ -1,0 +1,86 @@
+@JobAgent_Api_HostAddress = https://localhost:7290
+
+### Health
+GET {{JobAgent_Api_HostAddress}}/health
+Accept: application/json
+
+### Search the enabled public sources (24 hours or 7 days)
+POST {{JobAgent_Api_HostAddress}}/api/v1/jobs/search
+Content-Type: application/json
+
+{
+  "freshnessWindow": "Past7Days"
+}
+
+### Analyze a pasted job description
+POST {{JobAgent_Api_HostAddress}}/api/v1/jobs/analyze
+Content-Type: application/json
+
+{
+  "externalId": "manual-example-1",
+  "source": "Company career page",
+  "title": "Senior .NET Developer",
+  "company": "Example Company",
+  "country": "Germany",
+  "location": "Berlin, Germany",
+  "description": "Paste the complete English job description here. The working language is English. We are an international engineering team building services with C#, .NET, PostgreSQL, Redis and RabbitMQ.",
+  "applyUrl": "https://example.com/jobs/1",
+  "publishedAtUtc": null,
+  "workplaceType": "Hybrid",
+  "companyEmployeeCount": 1500,
+  "companyIsInternational": true,
+  "companyCountryCount": 8,
+  "relocationMentioned": false,
+  "salaryText": null,
+  "sourceSponsorshipStatus": null,
+  "sourceSponsorshipEvidence": null,
+  "freshnessWindow": "Past7Days"
+}
+
+### Fast path: analyze and generate the complete package in one call
+POST {{JobAgent_Api_HostAddress}}/api/v1/jobs/analyze-and-package
+Content-Type: application/json
+
+{
+  "externalId": "manual-fast-1",
+  "source": "Company career page",
+  "title": "Senior .NET Developer",
+  "company": "Example Company",
+  "country": "Germany",
+  "location": "Berlin, Germany",
+  "description": "Paste the complete job description here.",
+  "applyUrl": "https://example.com/jobs/1",
+  "publishedAtUtc": null,
+  "workplaceType": "Hybrid",
+  "companyEmployeeCount": 1500,
+  "companyIsInternational": true,
+  "companyCountryCount": 8,
+  "relocationMentioned": false,
+  "salaryText": null,
+  "sourceSponsorshipStatus": null,
+  "sourceSponsorshipEvidence": null,
+  "freshnessWindow": "Past7Days"
+}
+
+### Get all analyzed jobs
+GET {{JobAgent_Api_HostAddress}}/api/v1/jobs
+Accept: application/json
+
+### Generate resume, cover letter and answers
+# Replace JOB_ID
+POST {{JobAgent_Api_HostAddress}}/api/v1/jobs/JOB_ID/package
+Accept: application/json
+
+### Download the generated ZIP
+# Replace JOB_ID
+GET {{JobAgent_Api_HostAddress}}/api/v1/jobs/JOB_ID/package/download
+
+### Generate a prompt for optional manual improvement in ChatGPT
+# Replace JOB_ID
+POST {{JobAgent_Api_HostAddress}}/api/v1/jobs/JOB_ID/application-prompt
+Accept: application/json
+
+### Mark an application as manually submitted
+# Replace JOB_ID
+POST {{JobAgent_Api_HostAddress}}/api/v1/jobs/JOB_ID/mark-applied
+Accept: application/json

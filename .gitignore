@@ -1,0 +1,33 @@
+## .NET
+bin/
+obj/
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+TestResults/
+coverage/
+
+## Angular (for the future frontend)
+node_modules/
+dist/
+.angular/
+
+## Local settings and secrets
+appsettings.Local.json
+.env
+*.pfx
+*.key
+
+## OS files
+.DS_Store
+Thumbs.db
+
+# Runtime job-agent data and generated application packages
+src/JobAgent.Api/Data/runtime/
+
+.idea/
+*.sln.iml
+.DS_Store
